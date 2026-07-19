@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "scope": "directional gait RIFE 2x interpolation and runtime integration",
+  "automated_checks": {
+    "atlas_validation_ok": true,
+    "runtime_grid": [16, 9],
+    "codex_grid": [8, 9],
+    "total_frames": 73,
+    "codex_total_frames": 57,
+    "running_right_source_frame_count": 8,
+    "running_right_runtime_frame_count": 16,
+    "running_left_source_frame_count": 8,
+    "running_left_runtime_frame_count": 16,
+    "runtime_loop_duration_ms": 1060,
+    "runtime_keyframes_exact": true,
+    "running_right_adjacent_changes": [
+      0.170871,
+      0.110065,
+      0.135605,
+      0.173883,
+      0.170745,
+      0.126694,
+      0.112199,
+      0.194842
+    ],
+    "running_right_adjacent_change_cv": 0.201104,
+    "running_right_phase_pair_changes": [
+      0.069465,
+      0.062437,
+      0.02008,
+      0.066202
+    ],
+    "running_right_phase_pair_change_mean": 0.054546,
+    "running_right_center_drift_pixels": 0.5,
+    "running_right_bottom_drift_pixels": 0,
+    "running_right_runtime_bottom_drift_pixels": 4,
+    "running_left_pixel_exact_mirror": true,
+    "rife_thread_cap": 12,
+    "rife_process_cpu_affinity": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+    "transparent_rgb_zero": true,
+    "unused_cells_transparent": true
+  },
+  "visual_qa": {
+    "status": "pass",
+    "reviewer_note": "The 16-frame directional rows preserve all eight original keyframes, add clean intermediate leg and robe motion, keep the 1060 ms loop duration, show stable ground contact without black alpha edges, and remain exact same-index mirrors."
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,15 @@
+{
+  "state": "running-right",
+  "approved": true,
+  "source_sha256": "24a81babf2131eb76e63acc420af255f6d6dc1c924307e5dbd2f7b781f4fee13",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "visual_checks": {
+    "identity_consistent": true,
+    "proportions_consistent_with_canonical": true,
+    "frame_count_and_grid": true,
+    "direction_and_semantics": true,
+    "no_cross_cell_overlap": true,
+    "no_forbidden_effects": true
+  },
+  "note": "Approved gait repair: matched contact/down/passing/up phase geometry, shared baseline, stable identity and no forbidden effects."
+}

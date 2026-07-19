@@ -1,0 +1,369 @@
+{
+  "state": "running-left",
+  "derived": true,
+  "mirror_of": "running-right",
+  "source_state": "running-right",
+  "transform": "horizontal-mirror",
+  "frame_order": "preserved",
+  "source": "pipeline\\actions\\running-right\\source.png",
+  "source_metadata": "pipeline\\actions\\running-right\\metadata.json",
+  "source_size": [
+    1536,
+    1024
+  ],
+  "source_grid": [
+    4,
+    2
+  ],
+  "grid": [
+    4,
+    2
+  ],
+  "frame_count": 8,
+  "normalized_size": [
+    768,
+    832
+  ],
+  "source_sha256": "24a81babf2131eb76e63acc420af255f6d6dc1c924307e5dbd2f7b781f4fee13",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "approval": {
+    "state": "running-right",
+    "approved": true,
+    "source_sha256": "24a81babf2131eb76e63acc420af255f6d6dc1c924307e5dbd2f7b781f4fee13",
+    "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+    "visual_checks": {
+      "identity_consistent": true,
+      "proportions_consistent_with_canonical": true,
+      "frame_count_and_grid": true,
+      "direction_and_semantics": true,
+      "no_cross_cell_overlap": true,
+      "no_forbidden_effects": true
+    },
+    "note": "Approved gait repair: matched contact/down/passing/up phase geometry, shared baseline, stable identity and no forbidden effects."
+  },
+  "frames": [
+    {
+      "index": 0,
+      "source_frame": "pipeline\\actions\\running-right\\frames\\00.png",
+      "source_frame_sha256": "14f2a5c5f8c870d811b19f059d48b68ec81d4076619747ff42d7e18ddcea56ac",
+      "frame": "pipeline\\actions\\running-left\\frames\\00.png",
+      "frame_sha256": "6d4c19cf08e13393632bd27529462bd9265caa6a224986d99efde5761f87c4ba",
+      "source_alpha_bbox": [
+        91,
+        38,
+        678,
+        816
+      ],
+      "normalized_alpha_bbox": [
+        90,
+        38,
+        677,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 1.0,
+      "vertical_lift": 0
+    },
+    {
+      "index": 1,
+      "source_frame": "pipeline\\actions\\running-right\\frames\\01.png",
+      "source_frame_sha256": "ef769e70bc95bcd0f65cd82fb4dbad7fc7fcf32d58c6d956dd54cd7af112d6e9",
+      "frame": "pipeline\\actions\\running-left\\frames\\01.png",
+      "frame_sha256": "1e3486418a7bcbd3c4c8c10651336569d211ec88b29ea9965f5f0e5877d6afef",
+      "source_alpha_bbox": [
+        133,
+        26,
+        635,
+        816
+      ],
+      "normalized_alpha_bbox": [
+        133,
+        26,
+        635,
+        816
+      ],
+      "center_x": 384.0,
+      "bottom": 816,
+      "scale": 1.0,
+      "vertical_lift": 0
+    },
+    {
+      "index": 2,
+      "source_frame": "pipeline\\actions\\running-right\\frames\\02.png",
+      "source_frame_sha256": "fbd49424016ec667c3d937b6751c17212a4a72f417bb8a9c71bf6d078a261cc4",
+      "frame": "pipeline\\actions\\running-left\\frames\\02.png",
+      "frame_sha256": "920214c34fdc2c57799e2ed961ad1bf3b66f0bed6d3dab1257b791f39bbac32c",
+      "source_alpha_bbox": [
+        138,
+        30,
+        630,
+        816
+      ],
+      "normalized_alpha_bbox": [
+        138,
+        30,
+        630,
+        816
+      ],
+      "center_x": 384.0,
+      "bottom": 816,
+      "scale": 1.0,
+      "vertical_lift": 0
+    },
+    {
+      "index": 3,
+      "source_frame": "pipeline\\actions\\running-right\\frames\\03.png",
+      "source_frame_sha256": "6c0a46428dffea5b3d7d3cf5fda0d108e0e522596d427ca0351a0024dfe8e935",
+      "frame": "pipeline\\actions\\running-left\\frames\\03.png",
+      "frame_sha256": "7eb1a59f7c480c3a9092740d6938b7f7a26b477adc025bc8daf9377aa44a7c4b",
+      "source_alpha_bbox": [
+        133,
+        18,
+        636,
+        816
+      ],
+      "normalized_alpha_bbox": [
+        132,
+        18,
+        635,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 1.0,
+      "vertical_lift": 0
+    },
+    {
+      "index": 4,
+      "source_frame": "pipeline\\actions\\running-right\\frames\\04.png",
+      "source_frame_sha256": "9204ead8c1d8f5e92f35b26dfcc0aaea59e28e6c21e55c9f85d0cf70d4b55348",
+      "frame": "pipeline\\actions\\running-left\\frames\\04.png",
+      "frame_sha256": "27e635ca7ca69b425fac675b99cbda5ebf366d0cdda5ad076d84e82e9c574b79",
+      "source_alpha_bbox": [
+        84,
+        40,
+        684,
+        816
+      ],
+      "normalized_alpha_bbox": [
+        84,
+        40,
+        684,
+        816
+      ],
+      "center_x": 384.0,
+      "bottom": 816,
+      "scale": 1.0,
+      "vertical_lift": 0
+    },
+    {
+      "index": 5,
+      "source_frame": "pipeline\\actions\\running-right\\frames\\05.png",
+      "source_frame_sha256": "5b3ea4ddd367d339d1fa725b2dde5ddd98f467fddd013e54ea42564a150aad28",
+      "frame": "pipeline\\actions\\running-left\\frames\\05.png",
+      "frame_sha256": "e1c7a1a3eb08c01faca9fbc3f92e1f01cf8601b849d50da9f39fd948edca9aa5",
+      "source_alpha_bbox": [
+        133,
+        22,
+        636,
+        816
+      ],
+      "normalized_alpha_bbox": [
+        132,
+        22,
+        635,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 1.0,
+      "vertical_lift": 0
+    },
+    {
+      "index": 6,
+      "source_frame": "pipeline\\actions\\running-right\\frames\\06.png",
+      "source_frame_sha256": "27a743f7fdbcb25f0e65b82ae54e35cf824b49dfd7eae560f2ea3200b535c7b3",
+      "frame": "pipeline\\actions\\running-left\\frames\\06.png",
+      "frame_sha256": "6c79006246b6ba2f952e387d7133219e98206026d92cd58d0a52be0f96c03849",
+      "source_alpha_bbox": [
+        139,
+        25,
+        629,
+        816
+      ],
+      "normalized_alpha_bbox": [
+        139,
+        25,
+        629,
+        816
+      ],
+      "center_x": 384.0,
+      "bottom": 816,
+      "scale": 1.0,
+      "vertical_lift": 0
+    },
+    {
+      "index": 7,
+      "source_frame": "pipeline\\actions\\running-right\\frames\\07.png",
+      "source_frame_sha256": "26babac95a5747d9b77ac1d32dd879e70d0b5c11941ffe1a2eaee9281cd7eb60",
+      "frame": "pipeline\\actions\\running-left\\frames\\07.png",
+      "frame_sha256": "d75a562cce7f594d4d055d8420831ee1d67d66df4e6392f6abbaa36565dedec1",
+      "source_alpha_bbox": [
+        133,
+        16,
+        636,
+        816
+      ],
+      "normalized_alpha_bbox": [
+        132,
+        16,
+        635,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 1.0,
+      "vertical_lift": 0
+    }
+  ],
+  "runtime": {
+    "count": 16,
+    "durations": [
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      110,
+      110
+    ],
+    "frames_dir": "pipeline\\actions\\running-left\\runtime-frames",
+    "method": "same-index horizontal mirror of running-right RIFE runtime frames",
+    "transform": "horizontal-mirror",
+    "frame_order": "preserved",
+    "frames": [
+      {
+        "index": 0,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\00.png",
+        "source_frame_sha256": "14f2a5c5f8c870d811b19f059d48b68ec81d4076619747ff42d7e18ddcea56ac",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\00.png",
+        "frame_sha256": "6d4c19cf08e13393632bd27529462bd9265caa6a224986d99efde5761f87c4ba"
+      },
+      {
+        "index": 1,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\01.png",
+        "source_frame_sha256": "e12355926375702b1e234ae093b3ef34e4ec5592925b1df1b7b4800ff709127a",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\01.png",
+        "frame_sha256": "a3a9e4472d4650ebee41ee82e2d62ba7de32d716bd3e4856e718e89720a6675c"
+      },
+      {
+        "index": 2,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\02.png",
+        "source_frame_sha256": "ef769e70bc95bcd0f65cd82fb4dbad7fc7fcf32d58c6d956dd54cd7af112d6e9",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\02.png",
+        "frame_sha256": "1e3486418a7bcbd3c4c8c10651336569d211ec88b29ea9965f5f0e5877d6afef"
+      },
+      {
+        "index": 3,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\03.png",
+        "source_frame_sha256": "00f906d8dece7fdb7324d2c866c1a416e51a7cccba7d9fe593494405eb92f8a7",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\03.png",
+        "frame_sha256": "4d6cb5d7598647047174de83e683493603828f2a0d81e72f00520ec651d77cbe"
+      },
+      {
+        "index": 4,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\04.png",
+        "source_frame_sha256": "fbd49424016ec667c3d937b6751c17212a4a72f417bb8a9c71bf6d078a261cc4",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\04.png",
+        "frame_sha256": "920214c34fdc2c57799e2ed961ad1bf3b66f0bed6d3dab1257b791f39bbac32c"
+      },
+      {
+        "index": 5,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\05.png",
+        "source_frame_sha256": "3b90ef4ea823f1e51a27992c1e5c701abe57bd54e188cd442c3b66c52dba1710",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\05.png",
+        "frame_sha256": "a698675c6ae233dc76ba141090ff6184ef3869dc5d5a55984dda84176cd2e0ec"
+      },
+      {
+        "index": 6,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\06.png",
+        "source_frame_sha256": "6c0a46428dffea5b3d7d3cf5fda0d108e0e522596d427ca0351a0024dfe8e935",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\06.png",
+        "frame_sha256": "7eb1a59f7c480c3a9092740d6938b7f7a26b477adc025bc8daf9377aa44a7c4b"
+      },
+      {
+        "index": 7,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\07.png",
+        "source_frame_sha256": "2b5eb5121d112f1ac1c5c410a02eb0dc8774a4e85c814677dd4cdabf3e78b1c9",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\07.png",
+        "frame_sha256": "507a646eaf62d7d6cf1ffd1a2f4a377dfc2c6b7cfd7086ff5ab234948dcc1542"
+      },
+      {
+        "index": 8,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\08.png",
+        "source_frame_sha256": "9204ead8c1d8f5e92f35b26dfcc0aaea59e28e6c21e55c9f85d0cf70d4b55348",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\08.png",
+        "frame_sha256": "27e635ca7ca69b425fac675b99cbda5ebf366d0cdda5ad076d84e82e9c574b79"
+      },
+      {
+        "index": 9,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\09.png",
+        "source_frame_sha256": "6a47f63ab91b5560baf08cb1c1f510cbece77f2cb83778a965b3276f68b81877",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\09.png",
+        "frame_sha256": "8c848882f0a621f4a7c7e0dfbf3d76d0bb1a156cb2901de221c667a18c08827b"
+      },
+      {
+        "index": 10,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\10.png",
+        "source_frame_sha256": "5b3ea4ddd367d339d1fa725b2dde5ddd98f467fddd013e54ea42564a150aad28",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\10.png",
+        "frame_sha256": "e1c7a1a3eb08c01faca9fbc3f92e1f01cf8601b849d50da9f39fd948edca9aa5"
+      },
+      {
+        "index": 11,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\11.png",
+        "source_frame_sha256": "f0ce7ce48ec9ce85f4c71b05be60f38c612bc79c280dd2e37edb22a19c9fced8",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\11.png",
+        "frame_sha256": "8387c302395825621d9ef97716135d03090a3a22de67c863e22fb0ce5f236543"
+      },
+      {
+        "index": 12,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\12.png",
+        "source_frame_sha256": "27a743f7fdbcb25f0e65b82ae54e35cf824b49dfd7eae560f2ea3200b535c7b3",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\12.png",
+        "frame_sha256": "6c79006246b6ba2f952e387d7133219e98206026d92cd58d0a52be0f96c03849"
+      },
+      {
+        "index": 13,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\13.png",
+        "source_frame_sha256": "fe867f43576714f68e69e55308cf055f48ca7b245ddcad181f93d29aaf1d5fce",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\13.png",
+        "frame_sha256": "2d5335185c73051e15858a66e0cdec02e2340a1baf84b13aa00a6c4fa509c0d2"
+      },
+      {
+        "index": 14,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\14.png",
+        "source_frame_sha256": "26babac95a5747d9b77ac1d32dd879e70d0b5c11941ffe1a2eaee9281cd7eb60",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\14.png",
+        "frame_sha256": "d75a562cce7f594d4d055d8420831ee1d67d66df4e6392f6abbaa36565dedec1"
+      },
+      {
+        "index": 15,
+        "source_frame": "pipeline\\actions\\running-right\\runtime-frames\\15.png",
+        "source_frame_sha256": "bbfb3111ed49a3208a122a5fead695f9b1c78fb954fd4d76c41270aa79823361",
+        "frame": "pipeline\\actions\\running-left\\runtime-frames\\15.png",
+        "frame_sha256": "a36e4420c682d5c5faaa6bc6538f6de4b37070aaf993cf91fa5498838211b754"
+      }
+    ]
+  }
+}

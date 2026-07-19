@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "canonical": "pipeline\\references\\canonical-sheet.png",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "frame_size": [
+    768,
+    832
+  ],
+  "reference_changed": true
+}

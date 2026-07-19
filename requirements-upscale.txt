@@ -1,0 +1,9 @@
+-r requirements.txt
+
+# For NVIDIA acceleration, install the matching CUDA builds of torch and
+# torchvision first; these lower bounds also allow a CPU-only installation.
+torch>=2.0
+torchvision>=0.15
+basicsr==1.4.2
+realesrgan==0.3.0
+tqdm==4.67.3

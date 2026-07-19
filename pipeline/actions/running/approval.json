@@ -1,0 +1,14 @@
+{
+  "state": "running",
+  "approved": true,
+  "source_sha256": "26bac62477fd051829d82e49ae7ecfa71a5f10a325e7185ce41d68c6997bf28f",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "visual_checks": {
+    "identity_consistent": true,
+    "frame_count_and_grid": true,
+    "direction_and_semantics": true,
+    "no_cross_cell_overlap": true,
+    "no_forbidden_effects": true
+  },
+  "note": "最终基准下复核：6帧原地办公动作、人物完整。"
+}

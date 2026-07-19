@@ -1,0 +1,400 @@
+{
+  "state": "running-right",
+  "source": "pipeline\\actions\\running-right\\source.png",
+  "source_size": [
+    1536,
+    1024
+  ],
+  "grid": [
+    4,
+    2
+  ],
+  "frame_count": 8,
+  "cell_size": [
+    384,
+    512
+  ],
+  "normalized_size": [
+    768,
+    832
+  ],
+  "source_sha256": "24a81babf2131eb76e63acc420af255f6d6dc1c924307e5dbd2f7b781f4fee13",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "approval": {
+    "state": "running-right",
+    "approved": true,
+    "source_sha256": "24a81babf2131eb76e63acc420af255f6d6dc1c924307e5dbd2f7b781f4fee13",
+    "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+    "visual_checks": {
+      "identity_consistent": true,
+      "proportions_consistent_with_canonical": true,
+      "frame_count_and_grid": true,
+      "direction_and_semantics": true,
+      "no_cross_cell_overlap": true,
+      "no_forbidden_effects": true
+    },
+    "note": "Approved gait repair: matched contact/down/passing/up phase geometry, shared baseline, stable identity and no forbidden effects."
+  },
+  "frames": [
+    {
+      "index": 0,
+      "source_cell": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "sampled_key_rgb": [
+        15.0,
+        219.0,
+        41.0
+      ],
+      "transparent_pixels": 143958,
+      "opaque_pixels": 51904,
+      "alpha_bbox": [
+        54,
+        42,
+        350,
+        434
+      ],
+      "removed_tiny_components": 8,
+      "partial_key_spill_pixels": 3131,
+      "pure_chroma_residue_pixels": 1076,
+      "opaque_boundary_spill_pixels": 621,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 857,
+      "frame": "pipeline\\actions\\running-right\\frames\\00.png",
+      "source_alpha_bbox": [
+        54,
+        42,
+        350,
+        434
+      ],
+      "normalized_alpha_bbox": [
+        91,
+        38,
+        678,
+        816
+      ],
+      "center_x": 384.5,
+      "bottom": 816,
+      "scale": 1.985112,
+      "vertical_lift": 0
+    },
+    {
+      "index": 1,
+      "source_cell": [
+        384,
+        0,
+        768,
+        512
+      ],
+      "sampled_key_rgb": [
+        15.0,
+        219.0,
+        41.0
+      ],
+      "transparent_pixels": 147109,
+      "opaque_pixels": 48798,
+      "alpha_bbox": [
+        40,
+        42,
+        293,
+        440
+      ],
+      "removed_tiny_components": 6,
+      "partial_key_spill_pixels": 3113,
+      "pure_chroma_residue_pixels": 1061,
+      "opaque_boundary_spill_pixels": 587,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 615,
+      "frame": "pipeline\\actions\\running-right\\frames\\01.png",
+      "source_alpha_bbox": [
+        40,
+        42,
+        293,
+        440
+      ],
+      "normalized_alpha_bbox": [
+        133,
+        26,
+        635,
+        816
+      ],
+      "center_x": 384.0,
+      "bottom": 816,
+      "scale": 1.985112,
+      "vertical_lift": 0
+    },
+    {
+      "index": 2,
+      "source_cell": [
+        768,
+        0,
+        1152,
+        512
+      ],
+      "sampled_key_rgb": [
+        14.0,
+        219.0,
+        41.0
+      ],
+      "transparent_pixels": 152439,
+      "opaque_pixels": 43558,
+      "alpha_bbox": [
+        26,
+        43,
+        274,
+        439
+      ],
+      "removed_tiny_components": 9,
+      "partial_key_spill_pixels": 2807,
+      "pure_chroma_residue_pixels": 948,
+      "opaque_boundary_spill_pixels": 504,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 595,
+      "frame": "pipeline\\actions\\running-right\\frames\\02.png",
+      "source_alpha_bbox": [
+        26,
+        43,
+        274,
+        439
+      ],
+      "normalized_alpha_bbox": [
+        138,
+        30,
+        630,
+        816
+      ],
+      "center_x": 384.0,
+      "bottom": 816,
+      "scale": 1.985112,
+      "vertical_lift": 0
+    },
+    {
+      "index": 3,
+      "source_cell": [
+        1152,
+        0,
+        1536,
+        512
+      ],
+      "sampled_key_rgb": [
+        15.0,
+        219.0,
+        40.0
+      ],
+      "transparent_pixels": 148104,
+      "opaque_pixels": 47830,
+      "alpha_bbox": [
+        5,
+        42,
+        259,
+        444
+      ],
+      "removed_tiny_components": 12,
+      "partial_key_spill_pixels": 2867,
+      "pure_chroma_residue_pixels": 956,
+      "opaque_boundary_spill_pixels": 573,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 987,
+      "frame": "pipeline\\actions\\running-right\\frames\\03.png",
+      "source_alpha_bbox": [
+        5,
+        42,
+        259,
+        444
+      ],
+      "normalized_alpha_bbox": [
+        133,
+        18,
+        636,
+        816
+      ],
+      "center_x": 384.5,
+      "bottom": 816,
+      "scale": 1.985112,
+      "vertical_lift": 0
+    },
+    {
+      "index": 4,
+      "source_cell": [
+        0,
+        512,
+        384,
+        1024
+      ],
+      "sampled_key_rgb": [
+        15.0,
+        219.0,
+        40.0
+      ],
+      "transparent_pixels": 142574,
+      "opaque_pixels": 53344,
+      "alpha_bbox": [
+        52,
+        24,
+        354,
+        415
+      ],
+      "removed_tiny_components": 8,
+      "partial_key_spill_pixels": 3128,
+      "pure_chroma_residue_pixels": 967,
+      "opaque_boundary_spill_pixels": 591,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 1091,
+      "frame": "pipeline\\actions\\running-right\\frames\\04.png",
+      "source_alpha_bbox": [
+        52,
+        24,
+        354,
+        415
+      ],
+      "normalized_alpha_bbox": [
+        84,
+        40,
+        684,
+        816
+      ],
+      "center_x": 384.0,
+      "bottom": 816,
+      "scale": 1.985112,
+      "vertical_lift": 0
+    },
+    {
+      "index": 5,
+      "source_cell": [
+        384,
+        512,
+        768,
+        1024
+      ],
+      "sampled_key_rgb": [
+        14.0,
+        219.0,
+        41.0
+      ],
+      "transparent_pixels": 147800,
+      "opaque_pixels": 48063,
+      "alpha_bbox": [
+        39,
+        26,
+        293,
+        426
+      ],
+      "removed_tiny_components": 5,
+      "partial_key_spill_pixels": 3064,
+      "pure_chroma_residue_pixels": 960,
+      "opaque_boundary_spill_pixels": 591,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 826,
+      "frame": "pipeline\\actions\\running-right\\frames\\05.png",
+      "source_alpha_bbox": [
+        39,
+        26,
+        293,
+        426
+      ],
+      "normalized_alpha_bbox": [
+        133,
+        22,
+        636,
+        816
+      ],
+      "center_x": 384.5,
+      "bottom": 816,
+      "scale": 1.985112,
+      "vertical_lift": 0
+    },
+    {
+      "index": 6,
+      "source_cell": [
+        768,
+        512,
+        1152,
+        1024
+      ],
+      "sampled_key_rgb": [
+        14.0,
+        219.0,
+        41.0
+      ],
+      "transparent_pixels": 152121,
+      "opaque_pixels": 43767,
+      "alpha_bbox": [
+        26,
+        25,
+        273,
+        424
+      ],
+      "removed_tiny_components": 13,
+      "partial_key_spill_pixels": 2945,
+      "pure_chroma_residue_pixels": 894,
+      "opaque_boundary_spill_pixels": 582,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 597,
+      "frame": "pipeline\\actions\\running-right\\frames\\06.png",
+      "source_alpha_bbox": [
+        26,
+        25,
+        273,
+        424
+      ],
+      "normalized_alpha_bbox": [
+        139,
+        25,
+        629,
+        816
+      ],
+      "center_x": 384.0,
+      "bottom": 816,
+      "scale": 1.985112,
+      "vertical_lift": 0
+    },
+    {
+      "index": 7,
+      "source_cell": [
+        1152,
+        512,
+        1536,
+        1024
+      ],
+      "sampled_key_rgb": [
+        14.0,
+        219.0,
+        40.0
+      ],
+      "transparent_pixels": 148190,
+      "opaque_pixels": 47726,
+      "alpha_bbox": [
+        5,
+        25,
+        259,
+        428
+      ],
+      "removed_tiny_components": 4,
+      "partial_key_spill_pixels": 2845,
+      "pure_chroma_residue_pixels": 886,
+      "opaque_boundary_spill_pixels": 558,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 842,
+      "frame": "pipeline\\actions\\running-right\\frames\\07.png",
+      "source_alpha_bbox": [
+        5,
+        25,
+        259,
+        428
+      ],
+      "normalized_alpha_bbox": [
+        133,
+        16,
+        636,
+        816
+      ],
+      "center_x": 384.5,
+      "bottom": 816,
+      "scale": 1.985112,
+      "vertical_lift": 0
+    }
+  ]
+}

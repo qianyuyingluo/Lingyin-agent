@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "pet_name": "绫音",
+  "sheet_size": [1536, 1024],
+  "frame_size": [768, 832],
+  "runtime_atlas_columns": 16,
+  "codex_atlas_columns": 8,
+  "background": "#00ff00",
+  "gait_validation": {
+    "lower_region_start": 0.6,
+    "minimum_adjacent_change_mean": 0.1,
+    "maximum_adjacent_change_cv": 0.25,
+    "minimum_phase_pair_change_mean": 0.03,
+    "maximum_phase_pair_change_mean": 0.09
+  },
+  "states": [
+    {
+      "id": "idle",
+      "row": 0,
+      "count": 6,
+      "grid": [3, 2],
+      "durations": [280, 110, 110, 140, 140, 320],
+      "motion": "calm breathing loop: neutral, inhale, half blink, closed blink, eyes open, settle"
+    },
+    {
+      "id": "running-right",
+      "row": 1,
+      "count": 8,
+      "grid": [4, 2],
+      "durations": [120, 120, 120, 120, 120, 120, 120, 220],
+      "runtime_count": 16,
+      "runtime_frames_dir": "runtime-frames",
+      "runtime_keyframe_stride": 2,
+      "runtime_durations": [60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 110, 110],
+      "runtime_method": "RIFEv4.26_0921 cyclic 2x interpolation",
+      "runtime_bottom_tolerance": 5,
+      "motion": "right-facing travel cycle with alternating steps and robe sway; clear contact, down, passing and up poses twice"
+    },
+    {
+      "id": "running-left",
+      "row": 2,
+      "count": 8,
+      "grid": [4, 2],
+      "mirror_of": "running-right",
+      "durations": [120, 120, 120, 120, 120, 120, 120, 220],
+      "runtime_count": 16,
+      "runtime_frames_dir": "runtime-frames",
+      "runtime_keyframe_stride": 2,
+      "runtime_durations": [60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 60, 110, 110],
+      "runtime_method": "same-index horizontal mirror of running-right RIFE runtime frames",
+      "runtime_bottom_tolerance": 5,
+      "motion": "deterministic frame-by-frame horizontal mirror of running-right with original frame order preserved"
+    },
+    {
+      "id": "waving",
+      "row": 3,
+      "count": 4,
+      "grid": [2, 2],
+      "durations": [140, 140, 140, 280],
+      "motion": "greeting loop: rest, raise free hand, wave outward, return; fan remains in the same hand"
+    },
+    {
+      "id": "jumping",
+      "row": 4,
+      "count": 5,
+      "grid": [3, 2],
+      "durations": [140, 140, 140, 140, 280],
+      "ground_frames": [0, 4],
+      "motion": "jump loop: anticipation crouch, lift, airborne peak, descent, settled landing; sixth grid cell blank"
+    },
+    {
+      "id": "failed",
+      "row": 5,
+      "count": 8,
+      "grid": [4, 2],
+      "durations": [140, 140, 140, 140, 140, 140, 140, 240],
+      "motion": "quiet disappointed reaction: confidence fades, shoulders lower, sad expression, recover slightly; no detached symbols"
+    },
+    {
+      "id": "waiting",
+      "row": 6,
+      "count": 6,
+      "grid": [3, 2],
+      "durations": [150, 150, 150, 150, 150, 260],
+      "motion": "expectant waiting loop: attentive neutral, small head tilt, asking gesture, hold, blink, return"
+    },
+    {
+      "id": "running",
+      "row": 7,
+      "count": 6,
+      "grid": [3, 2],
+      "durations": [120, 120, 120, 120, 120, 220],
+      "motion": "focused task-work loop: concentrate, inspect fan, think, small hand adjustment, blink, settle; not foot-running"
+    },
+    {
+      "id": "review",
+      "row": 8,
+      "count": 6,
+      "grid": [3, 2],
+      "durations": [150, 150, 150, 150, 150, 280],
+      "motion": "careful review loop: lean and inspect, narrow eyes, slight head tilt, hold focus, blink, return"
+    }
+  ]
+}

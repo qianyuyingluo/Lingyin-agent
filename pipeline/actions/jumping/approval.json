@@ -1,0 +1,14 @@
+{
+  "state": "jumping",
+  "approved": true,
+  "source_sha256": "0a355ca4c06d85f5a94e586d624cb656db85e0bbdf7b56c66d82bc256a3ec802",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "visual_checks": {
+    "identity_consistent": true,
+    "frame_count_and_grid": true,
+    "direction_and_semantics": true,
+    "no_cross_cell_overlap": true,
+    "no_forbidden_effects": true
+  },
+  "note": "最终基准下复核：5帧跳跃且第6格留空、人物完整。"
+}

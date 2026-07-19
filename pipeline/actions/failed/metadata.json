@@ -1,0 +1,399 @@
+{
+  "state": "failed",
+  "source": "pipeline\\actions\\failed\\source.png",
+  "source_size": [
+    1536,
+    1024
+  ],
+  "grid": [
+    4,
+    2
+  ],
+  "frame_count": 8,
+  "cell_size": [
+    384,
+    512
+  ],
+  "normalized_size": [
+    768,
+    832
+  ],
+  "source_sha256": "c9dada274f5d3c0cb9066194a0e1ad5fd2bddbdeb37217adf4df9d2ef60d4b8d",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "approval": {
+    "state": "failed",
+    "approved": true,
+    "source_sha256": "c9dada274f5d3c0cb9066194a0e1ad5fd2bddbdeb37217adf4df9d2ef60d4b8d",
+    "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+    "visual_checks": {
+      "identity_consistent": true,
+      "frame_count_and_grid": true,
+      "direction_and_semantics": true,
+      "no_cross_cell_overlap": true,
+      "no_forbidden_effects": true
+    },
+    "note": "最终基准下复核：8帧失败反应、无悬浮符号、人物完整。"
+  },
+  "frames": [
+    {
+      "index": 0,
+      "source_cell": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "sampled_key_rgb": [
+        19.0,
+        240.0,
+        21.0
+      ],
+      "transparent_pixels": 151331,
+      "opaque_pixels": 44142,
+      "alpha_bbox": [
+        140,
+        90,
+        352,
+        476
+      ],
+      "removed_tiny_components": 5,
+      "partial_key_spill_pixels": 3900,
+      "pure_chroma_residue_pixels": 1623,
+      "opaque_boundary_spill_pixels": 652,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 0,
+      "frame": "pipeline\\actions\\failed\\frames\\00.png",
+      "source_alpha_bbox": [
+        140,
+        90,
+        352,
+        476
+      ],
+      "normalized_alpha_bbox": [
+        171,
+        42,
+        596,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 2.005013,
+      "vertical_lift": 0
+    },
+    {
+      "index": 1,
+      "source_cell": [
+        384,
+        0,
+        768,
+        512
+      ],
+      "sampled_key_rgb": [
+        20.0,
+        240.0,
+        21.0
+      ],
+      "transparent_pixels": 152185,
+      "opaque_pixels": 43225,
+      "alpha_bbox": [
+        109,
+        86,
+        311,
+        476
+      ],
+      "removed_tiny_components": 3,
+      "partial_key_spill_pixels": 3893,
+      "pure_chroma_residue_pixels": 1579,
+      "opaque_boundary_spill_pixels": 699,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 0,
+      "frame": "pipeline\\actions\\failed\\frames\\01.png",
+      "source_alpha_bbox": [
+        109,
+        86,
+        311,
+        476
+      ],
+      "normalized_alpha_bbox": [
+        181,
+        34,
+        586,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 2.005013,
+      "vertical_lift": 0
+    },
+    {
+      "index": 2,
+      "source_cell": [
+        768,
+        0,
+        1152,
+        512
+      ],
+      "sampled_key_rgb": [
+        19.0,
+        240.0,
+        21.0
+      ],
+      "transparent_pixels": 154606,
+      "opaque_pixels": 40953,
+      "alpha_bbox": [
+        81,
+        94,
+        272,
+        475
+      ],
+      "removed_tiny_components": 2,
+      "partial_key_spill_pixels": 3445,
+      "pure_chroma_residue_pixels": 1368,
+      "opaque_boundary_spill_pixels": 588,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 74,
+      "frame": "pipeline\\actions\\failed\\frames\\02.png",
+      "source_alpha_bbox": [
+        81,
+        94,
+        272,
+        475
+      ],
+      "normalized_alpha_bbox": [
+        192,
+        52,
+        575,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 2.005013,
+      "vertical_lift": 0
+    },
+    {
+      "index": 3,
+      "source_cell": [
+        1152,
+        0,
+        1536,
+        512
+      ],
+      "sampled_key_rgb": [
+        20.0,
+        240.0,
+        20.0
+      ],
+      "transparent_pixels": 157007,
+      "opaque_pixels": 38567,
+      "alpha_bbox": [
+        54,
+        96,
+        242,
+        476
+      ],
+      "removed_tiny_components": 3,
+      "partial_key_spill_pixels": 3658,
+      "pure_chroma_residue_pixels": 1503,
+      "opaque_boundary_spill_pixels": 521,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 0,
+      "frame": "pipeline\\actions\\failed\\frames\\03.png",
+      "source_alpha_bbox": [
+        54,
+        96,
+        242,
+        476
+      ],
+      "normalized_alpha_bbox": [
+        195,
+        54,
+        572,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 2.005013,
+      "vertical_lift": 0
+    },
+    {
+      "index": 4,
+      "source_cell": [
+        0,
+        512,
+        384,
+        1024
+      ],
+      "sampled_key_rgb": [
+        19.0,
+        241.0,
+        19.0
+      ],
+      "transparent_pixels": 153408,
+      "opaque_pixels": 42054,
+      "alpha_bbox": [
+        130,
+        48,
+        335,
+        444
+      ],
+      "removed_tiny_components": 3,
+      "partial_key_spill_pixels": 4040,
+      "pure_chroma_residue_pixels": 1545,
+      "opaque_boundary_spill_pixels": 609,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 0,
+      "frame": "pipeline\\actions\\failed\\frames\\04.png",
+      "source_alpha_bbox": [
+        130,
+        48,
+        335,
+        444
+      ],
+      "normalized_alpha_bbox": [
+        178,
+        22,
+        589,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 2.005013,
+      "vertical_lift": 0
+    },
+    {
+      "index": 5,
+      "source_cell": [
+        384,
+        512,
+        768,
+        1024
+      ],
+      "sampled_key_rgb": [
+        19.0,
+        240.0,
+        21.0
+      ],
+      "transparent_pixels": 152754,
+      "opaque_pixels": 42853,
+      "alpha_bbox": [
+        97,
+        47,
+        299,
+        444
+      ],
+      "removed_tiny_components": 2,
+      "partial_key_spill_pixels": 3564,
+      "pure_chroma_residue_pixels": 1515,
+      "opaque_boundary_spill_pixels": 600,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 184,
+      "frame": "pipeline\\actions\\failed\\frames\\05.png",
+      "source_alpha_bbox": [
+        97,
+        47,
+        299,
+        444
+      ],
+      "normalized_alpha_bbox": [
+        181,
+        20,
+        585,
+        816
+      ],
+      "center_x": 383.0,
+      "bottom": 816,
+      "scale": 2.005013,
+      "vertical_lift": 0
+    },
+    {
+      "index": 6,
+      "source_cell": [
+        768,
+        512,
+        1152,
+        1024
+      ],
+      "sampled_key_rgb": [
+        19.0,
+        240.0,
+        20.0
+      ],
+      "transparent_pixels": 153901,
+      "opaque_pixels": 41628,
+      "alpha_bbox": [
+        72,
+        45,
+        280,
+        444
+      ],
+      "removed_tiny_components": 1,
+      "partial_key_spill_pixels": 3601,
+      "pure_chroma_residue_pixels": 1413,
+      "opaque_boundary_spill_pixels": 592,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 1180,
+      "frame": "pipeline\\actions\\failed\\frames\\06.png",
+      "source_alpha_bbox": [
+        72,
+        45,
+        280,
+        444
+      ],
+      "normalized_alpha_bbox": [
+        175,
+        16,
+        591,
+        816
+      ],
+      "center_x": 383.0,
+      "bottom": 816,
+      "scale": 2.005013,
+      "vertical_lift": 0
+    },
+    {
+      "index": 7,
+      "source_cell": [
+        1152,
+        512,
+        1536,
+        1024
+      ],
+      "sampled_key_rgb": [
+        19.0,
+        240.0,
+        19.0
+      ],
+      "transparent_pixels": 151671,
+      "opaque_pixels": 43856,
+      "alpha_bbox": [
+        44,
+        45,
+        247,
+        444
+      ],
+      "removed_tiny_components": 1,
+      "partial_key_spill_pixels": 3676,
+      "pure_chroma_residue_pixels": 1422,
+      "opaque_boundary_spill_pixels": 580,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 130,
+      "frame": "pipeline\\actions\\failed\\frames\\07.png",
+      "source_alpha_bbox": [
+        44,
+        45,
+        247,
+        444
+      ],
+      "normalized_alpha_bbox": [
+        180,
+        16,
+        587,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 2.005013,
+      "vertical_lift": 0
+    }
+  ]
+}

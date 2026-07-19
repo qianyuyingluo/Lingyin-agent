@@ -1,0 +1,14 @@
+{
+  "state": "review",
+  "approved": true,
+  "source_sha256": "7b85493dece1615693be0f6f16b9fa18f3eb850e1834a6adf7f394ff8d775647",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "visual_checks": {
+    "identity_consistent": true,
+    "frame_count_and_grid": true,
+    "direction_and_semantics": true,
+    "no_cross_cell_overlap": true,
+    "no_forbidden_effects": true
+  },
+  "note": "最终基准下复核：6帧审阅动作、人物完整。"
+}

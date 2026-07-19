@@ -1,0 +1,264 @@
+{
+  "state": "jumping",
+  "source": "pipeline\\actions\\jumping\\source.png",
+  "source_size": [
+    1536,
+    1024
+  ],
+  "grid": [
+    3,
+    2
+  ],
+  "frame_count": 5,
+  "cell_size": [
+    512,
+    512
+  ],
+  "normalized_size": [
+    768,
+    832
+  ],
+  "source_sha256": "0a355ca4c06d85f5a94e586d624cb656db85e0bbdf7b56c66d82bc256a3ec802",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "approval": {
+    "state": "jumping",
+    "approved": true,
+    "source_sha256": "0a355ca4c06d85f5a94e586d624cb656db85e0bbdf7b56c66d82bc256a3ec802",
+    "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+    "visual_checks": {
+      "identity_consistent": true,
+      "frame_count_and_grid": true,
+      "direction_and_semantics": true,
+      "no_cross_cell_overlap": true,
+      "no_forbidden_effects": true
+    },
+    "note": "最终基准下复核：5帧跳跃且第6格留空、人物完整。"
+  },
+  "frames": [
+    {
+      "index": 0,
+      "source_cell": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "sampled_key_rgb": [
+        8.0,
+        238.0,
+        18.0
+      ],
+      "transparent_pixels": 210933,
+      "opaque_pixels": 50159,
+      "alpha_bbox": [
+        92,
+        182,
+        461,
+        461
+      ],
+      "removed_tiny_components": 4,
+      "partial_key_spill_pixels": 3685,
+      "pure_chroma_residue_pixels": 1669,
+      "opaque_boundary_spill_pixels": 595,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 2027,
+      "frame": "pipeline\\actions\\jumping\\frames\\00.png",
+      "source_alpha_bbox": [
+        92,
+        182,
+        461,
+        461
+      ],
+      "normalized_alpha_bbox": [
+        51,
+        313,
+        716,
+        816
+      ],
+      "center_x": 383.5,
+      "bottom": 816,
+      "scale": 1.801802,
+      "vertical_lift": 0
+    },
+    {
+      "index": 1,
+      "source_cell": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "sampled_key_rgb": [
+        8.0,
+        238.0,
+        18.0
+      ],
+      "transparent_pixels": 193457,
+      "opaque_pixels": 66779,
+      "alpha_bbox": [
+        59,
+        59,
+        427,
+        453
+      ],
+      "removed_tiny_components": 11,
+      "partial_key_spill_pixels": 7037,
+      "pure_chroma_residue_pixels": 3189,
+      "opaque_boundary_spill_pixels": 975,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 411,
+      "frame": "pipeline\\actions\\jumping\\frames\\01.png",
+      "source_alpha_bbox": [
+        59,
+        59,
+        427,
+        453
+      ],
+      "normalized_alpha_bbox": [
+        52,
+        93,
+        715,
+        802
+      ],
+      "center_x": 383.5,
+      "bottom": 802,
+      "scale": 1.801802,
+      "vertical_lift": 14
+    },
+    {
+      "index": 2,
+      "source_cell": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "sampled_key_rgb": [
+        9.0,
+        238.0,
+        17.0
+      ],
+      "transparent_pixels": 181226,
+      "opaque_pixels": 79086,
+      "alpha_bbox": [
+        44,
+        29,
+        438,
+        451
+      ],
+      "removed_tiny_components": 5,
+      "partial_key_spill_pixels": 6550,
+      "pure_chroma_residue_pixels": 3006,
+      "opaque_boundary_spill_pixels": 991,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 957,
+      "frame": "pipeline\\actions\\jumping\\frames\\02.png",
+      "source_alpha_bbox": [
+        44,
+        29,
+        438,
+        451
+      ],
+      "normalized_alpha_bbox": [
+        29,
+        38,
+        739,
+        798
+      ],
+      "center_x": 384.0,
+      "bottom": 798,
+      "scale": 1.801802,
+      "vertical_lift": 18
+    },
+    {
+      "index": 3,
+      "source_cell": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "sampled_key_rgb": [
+        8.0,
+        239.0,
+        17.0
+      ],
+      "transparent_pixels": 191640,
+      "opaque_pixels": 68426,
+      "alpha_bbox": [
+        88,
+        17,
+        470,
+        417
+      ],
+      "removed_tiny_components": 4,
+      "partial_key_spill_pixels": 7860,
+      "pure_chroma_residue_pixels": 3498,
+      "opaque_boundary_spill_pixels": 1004,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 0,
+      "frame": "pipeline\\actions\\jumping\\frames\\03.png",
+      "source_alpha_bbox": [
+        88,
+        17,
+        470,
+        417
+      ],
+      "normalized_alpha_bbox": [
+        40,
+        16,
+        728,
+        737
+      ],
+      "center_x": 384.0,
+      "bottom": 737,
+      "scale": 1.801802,
+      "vertical_lift": 79
+    },
+    {
+      "index": 4,
+      "source_cell": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "sampled_key_rgb": [
+        8.0,
+        238.0,
+        17.0
+      ],
+      "transparent_pixels": 209748,
+      "opaque_pixels": 51287,
+      "alpha_bbox": [
+        77,
+        124,
+        441,
+        423
+      ],
+      "removed_tiny_components": 7,
+      "partial_key_spill_pixels": 4073,
+      "pure_chroma_residue_pixels": 1898,
+      "opaque_boundary_spill_pixels": 590,
+      "global_chroma_key": true,
+      "enclosed_chroma_pixels": 2579,
+      "frame": "pipeline\\actions\\jumping\\frames\\04.png",
+      "source_alpha_bbox": [
+        77,
+        124,
+        441,
+        423
+      ],
+      "normalized_alpha_bbox": [
+        56,
+        277,
+        712,
+        816
+      ],
+      "center_x": 384.0,
+      "bottom": 816,
+      "scale": 1.801802,
+      "vertical_lift": 0
+    }
+  ]
+}

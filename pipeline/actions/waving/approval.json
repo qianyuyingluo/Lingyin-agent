@@ -1,0 +1,15 @@
+{
+  "state": "waving",
+  "approved": true,
+  "source_sha256": "54790372e226913d25546d3f2067917d424c67808eb4c66833d4bc4cad0c702f",
+  "canonical_sha256": "05f1fad8473919ed20de42a814134c7a50f0e050e7dd928561460a115f5372a4",
+  "visual_checks": {
+    "identity_consistent": true,
+    "proportions_consistent_with_canonical": true,
+    "frame_count_and_grid": true,
+    "direction_and_semantics": true,
+    "no_cross_cell_overlap": true,
+    "no_forbidden_effects": true
+  },
+  "note": "Final landmark-aligned greeting row: head width 164.43-167.86px, head height 152-155px, head-height fluctuation 1.95%, full-body height 798-800px; identity, fan side, four poses, baseline and clean transparency checked."
+}

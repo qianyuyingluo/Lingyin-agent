@@ -1,0 +1,228 @@
+{
+  "ok": true,
+  "atlas": "pipeline\\output\\lingyin-atlas-hd.png",
+  "codex_atlas": "pipeline\\output\\lingyin-atlas-codex.webp",
+  "atlas_sha256": "5c3b3813c7c3972955b6a187e537dacf1fc003f88420343dd021173ae45e5a11",
+  "codex_atlas_sha256": "950912574bea00436fc2c150d4dc19988c05c7c393b0727ecc00f167532b926a",
+  "atlas_size": [
+    12288,
+    7488
+  ],
+  "codex_atlas_size": [
+    1536,
+    1872
+  ],
+  "frame_size": [
+    768,
+    832
+  ],
+  "grid": [
+    16,
+    9
+  ],
+  "codex_grid": [
+    8,
+    9
+  ],
+  "states": [
+    {
+      "id": "idle",
+      "row": 0,
+      "frames": 6,
+      "source_frames": 6,
+      "runtime_method": "source frames",
+      "runtime_keyframe_stride": 1,
+      "runtime_keyframes_exact": true,
+      "runtime_loop_duration_ms": 1100,
+      "center_x_drift": 0.5,
+      "bottom_drift": 0,
+      "runtime_bbox_center_drift": 0.5,
+      "runtime_bottom_drift": 0
+    },
+    {
+      "id": "running-right",
+      "row": 1,
+      "frames": 16,
+      "source_frames": 8,
+      "runtime_method": "RIFEv4.26_0921 cyclic 2x interpolation",
+      "runtime_keyframe_stride": 2,
+      "runtime_keyframes_exact": true,
+      "runtime_loop_duration_ms": 1060,
+      "center_x_drift": 0.5,
+      "bottom_drift": 0,
+      "runtime_bbox_center_drift": 18.0,
+      "runtime_bottom_drift": 4,
+      "gait": {
+        "lower_region_start": 0.6,
+        "adjacent_changes": [
+          0.170871,
+          0.110065,
+          0.135605,
+          0.173883,
+          0.170745,
+          0.126694,
+          0.112199,
+          0.194842
+        ],
+        "adjacent_change_mean": 0.149363,
+        "adjacent_change_min": 0.110065,
+        "adjacent_change_max": 0.194842,
+        "adjacent_change_cv": 0.201104,
+        "phase_pair_changes": [
+          0.069465,
+          0.062437,
+          0.02008,
+          0.066202
+        ],
+        "phase_pair_change_mean": 0.054546,
+        "opposite_change_mean": 0.054546,
+        "opposite_pairs": [
+          0.069465,
+          0.062437,
+          0.02008,
+          0.066202
+        ]
+      }
+    },
+    {
+      "id": "running-left",
+      "row": 2,
+      "frames": 16,
+      "source_frames": 8,
+      "runtime_method": "same-index horizontal mirror of running-right RIFE runtime frames",
+      "runtime_keyframe_stride": 2,
+      "runtime_keyframes_exact": true,
+      "runtime_loop_duration_ms": 1060,
+      "center_x_drift": 0.5,
+      "bottom_drift": 0,
+      "runtime_bbox_center_drift": 18.0,
+      "runtime_bottom_drift": 4,
+      "gait": {
+        "lower_region_start": 0.6,
+        "adjacent_changes": [
+          0.170871,
+          0.110065,
+          0.135605,
+          0.173883,
+          0.170745,
+          0.126694,
+          0.112199,
+          0.194842
+        ],
+        "adjacent_change_mean": 0.149363,
+        "adjacent_change_min": 0.110065,
+        "adjacent_change_max": 0.194842,
+        "adjacent_change_cv": 0.201104,
+        "phase_pair_changes": [
+          0.069465,
+          0.062437,
+          0.02008,
+          0.066202
+        ],
+        "phase_pair_change_mean": 0.054546,
+        "opposite_change_mean": 0.054546,
+        "opposite_pairs": [
+          0.069465,
+          0.062437,
+          0.02008,
+          0.066202
+        ]
+      },
+      "mirror_of": "running-right",
+      "transform": "horizontal-mirror",
+      "frame_order": "preserved",
+      "pixel_exact_mirror": true
+    },
+    {
+      "id": "waving",
+      "row": 3,
+      "frames": 4,
+      "source_frames": 4,
+      "runtime_method": "source frames",
+      "runtime_keyframe_stride": 1,
+      "runtime_keyframes_exact": true,
+      "runtime_loop_duration_ms": 700,
+      "center_x_drift": 0.5,
+      "bottom_drift": 0,
+      "runtime_bbox_center_drift": 0.5,
+      "runtime_bottom_drift": 0
+    },
+    {
+      "id": "jumping",
+      "row": 4,
+      "frames": 5,
+      "source_frames": 5,
+      "runtime_method": "source frames",
+      "runtime_keyframe_stride": 1,
+      "runtime_keyframes_exact": true,
+      "runtime_loop_duration_ms": 840,
+      "center_x_drift": 0.5,
+      "bottom_drift": 79,
+      "runtime_bbox_center_drift": 0.5,
+      "runtime_bottom_drift": 79
+    },
+    {
+      "id": "failed",
+      "row": 5,
+      "frames": 8,
+      "source_frames": 8,
+      "runtime_method": "source frames",
+      "runtime_keyframe_stride": 1,
+      "runtime_keyframes_exact": true,
+      "runtime_loop_duration_ms": 1220,
+      "center_x_drift": 0.5,
+      "bottom_drift": 0,
+      "runtime_bbox_center_drift": 0.5,
+      "runtime_bottom_drift": 0
+    },
+    {
+      "id": "waiting",
+      "row": 6,
+      "frames": 6,
+      "source_frames": 6,
+      "runtime_method": "source frames",
+      "runtime_keyframe_stride": 1,
+      "runtime_keyframes_exact": true,
+      "runtime_loop_duration_ms": 1010,
+      "center_x_drift": 1.0,
+      "bottom_drift": 0,
+      "runtime_bbox_center_drift": 1.0,
+      "runtime_bottom_drift": 0
+    },
+    {
+      "id": "running",
+      "row": 7,
+      "frames": 6,
+      "source_frames": 6,
+      "runtime_method": "source frames",
+      "runtime_keyframe_stride": 1,
+      "runtime_keyframes_exact": true,
+      "runtime_loop_duration_ms": 820,
+      "center_x_drift": 1.0,
+      "bottom_drift": 0,
+      "runtime_bbox_center_drift": 1.0,
+      "runtime_bottom_drift": 0
+    },
+    {
+      "id": "review",
+      "row": 8,
+      "frames": 6,
+      "source_frames": 6,
+      "runtime_method": "source frames",
+      "runtime_keyframe_stride": 1,
+      "runtime_keyframes_exact": true,
+      "runtime_loop_duration_ms": 1030,
+      "center_x_drift": 1.0,
+      "bottom_drift": 0,
+      "runtime_bbox_center_drift": 1.0,
+      "runtime_bottom_drift": 0
+    }
+  ],
+  "transparent_rgb_zero": true,
+  "unused_cells_transparent": true,
+  "codex_transparent_rgb_zero": true,
+  "codex_unused_cells_transparent": true,
+  "total_frames": 73,
+  "codex_total_frames": 57,
+  "errors": []
+}

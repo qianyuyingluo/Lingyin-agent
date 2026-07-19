@@ -1,0 +1,252 @@
+{
+  "trial": "RIFE cyclic 2x interpolation",
+  "action": "running-right",
+  "production_assets_modified": true,
+  "integrated_frames_dir": "pipeline\\actions\\running-right\\runtime-frames",
+  "model_package": "RIFEv4.26_0921",
+  "model_wrapper_version": 4.25,
+  "model_sha256": "45c7f74156704769dc9f85cfcaf8552e1e926f9399dcfa3a553dee88fac6f53f",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch_version": "2.12.0+cu130",
+  "cpu_logical_count": 24,
+  "thread_cap": 12,
+  "torch_threads": 12,
+  "torch_interop_threads": 1,
+  "process_cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "thread_environment": {
+    "OMP_NUM_THREADS": "12",
+    "MKL_NUM_THREADS": "12",
+    "OPENBLAS_NUM_THREADS": "12",
+    "NUMEXPR_NUM_THREADS": "12",
+    "VECLIB_MAXIMUM_THREADS": "12",
+    "BLIS_NUM_THREADS": "12"
+  },
+  "input_frame_count": 8,
+  "output_frame_count": 16,
+  "frame_size": [
+    768,
+    832
+  ],
+  "input_durations_ms": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    220
+  ],
+  "output_durations_ms": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    110,
+    110
+  ],
+  "input_loop_duration_ms": 1060,
+  "output_loop_duration_ms": 1060,
+  "pair_inference_seconds": [
+    1.07,
+    0.104,
+    0.098,
+    0.103,
+    0.102,
+    0.101,
+    0.11,
+    0.106
+  ],
+  "total_seconds": 3.935,
+  "cuda_peak_memory_mib": 1032.5,
+  "alpha_strategy": "one RIFE flow and blend mask shared by premultiplied RGB and alpha",
+  "qa": {
+    "source_files": [
+      "00.png",
+      "01.png",
+      "02.png",
+      "03.png",
+      "04.png",
+      "05.png",
+      "06.png",
+      "07.png"
+    ],
+    "cyclic_last_to_first_pair_included": true,
+    "keyframes_byte_exact": true,
+    "all_frames_same_size": true,
+    "empty_frame_count": 0,
+    "transparent_pixels_with_nonzero_rgb": 0,
+    "bboxes": [
+      {
+        "x0": 91,
+        "y0": 38,
+        "x1": 677,
+        "y1": 815,
+        "area": 211209,
+        "center_x": 393.553,
+        "bottom": 815
+      },
+      {
+        "x0": 112,
+        "y0": 32,
+        "x1": 620,
+        "y1": 813,
+        "area": 202952,
+        "center_x": 417.124,
+        "bottom": 813
+      },
+      {
+        "x0": 133,
+        "y0": 26,
+        "x1": 634,
+        "y1": 815,
+        "area": 198603,
+        "center_x": 437.699,
+        "bottom": 815
+      },
+      {
+        "x0": 135,
+        "y0": 29,
+        "x1": 632,
+        "y1": 816,
+        "area": 188703,
+        "center_x": 436.641,
+        "bottom": 816
+      },
+      {
+        "x0": 138,
+        "y0": 30,
+        "x1": 629,
+        "y1": 815,
+        "area": 177388,
+        "center_x": 435.621,
+        "bottom": 815
+      },
+      {
+        "x0": 136,
+        "y0": 24,
+        "x1": 632,
+        "y1": 815,
+        "area": 186151,
+        "center_x": 435.877,
+        "bottom": 815
+      },
+      {
+        "x0": 133,
+        "y0": 18,
+        "x1": 635,
+        "y1": 815,
+        "area": 194736,
+        "center_x": 434.567,
+        "bottom": 815
+      },
+      {
+        "x0": 107,
+        "y0": 29,
+        "x1": 631,
+        "y1": 812,
+        "area": 206423,
+        "center_x": 413.242,
+        "bottom": 812
+      },
+      {
+        "x0": 84,
+        "y0": 40,
+        "x1": 683,
+        "y1": 815,
+        "area": 216887,
+        "center_x": 392.816,
+        "bottom": 815
+      },
+      {
+        "x0": 108,
+        "y0": 30,
+        "x1": 635,
+        "y1": 812,
+        "area": 204298,
+        "center_x": 419.199,
+        "bottom": 812
+      },
+      {
+        "x0": 133,
+        "y0": 22,
+        "x1": 635,
+        "y1": 815,
+        "area": 195852,
+        "center_x": 440.49,
+        "bottom": 815
+      },
+      {
+        "x0": 136,
+        "y0": 23,
+        "x1": 632,
+        "y1": 816,
+        "area": 187949,
+        "center_x": 438.943,
+        "bottom": 816
+      },
+      {
+        "x0": 139,
+        "y0": 25,
+        "x1": 628,
+        "y1": 815,
+        "area": 178432,
+        "center_x": 437.353,
+        "bottom": 815
+      },
+      {
+        "x0": 136,
+        "y0": 20,
+        "x1": 632,
+        "y1": 815,
+        "area": 187379,
+        "center_x": 438.759,
+        "bottom": 815
+      },
+      {
+        "x0": 133,
+        "y0": 16,
+        "x1": 635,
+        "y1": 815,
+        "area": 194335,
+        "center_x": 440.313,
+        "bottom": 815
+      },
+      {
+        "x0": 112,
+        "y0": 27,
+        "x1": 623,
+        "y1": 811,
+        "area": 203312,
+        "center_x": 416.97,
+        "bottom": 811
+      }
+    ],
+    "warnings": [],
+    "deterministic_checks_passed": true
+  }
+}
